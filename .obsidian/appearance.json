@@ -2,5 +2,6 @@
   "showViewHeader": true,
   "enabledCssSnippets": [
     "mpu-relay"
-  ]
+  ],
+  "showRibbon": true
 }
